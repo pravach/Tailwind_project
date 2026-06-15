@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+.button_animation{
+            background-color: orange;
+            color: aliceblue;
+            border-radius: 20px;
+            border-color: aliceblue;
+            animation-name: slide;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes slide {
+            0%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(100px) scale(1.2);
+                
+            }
+            100%
+            {
+                transform: translateY(0);
+            }
+            
+        }
+    .button_animation:hover{
+            animation-play-state: paused;
+        }
+    
