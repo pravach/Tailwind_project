@@ -26,4 +26,26 @@
     .button_animation:hover{
             animation-play-state: paused;
         }
+    .h{
+        animation-name: heading;
+        animation-duration: 4s;
+        animation-iteration-count: infinite;
+        
+
+    }
+    @keyframes heading {
+        0%{
+            transform:scale(1) ;
+        }
+        50%{
+            transform: scale(1.5);
+        }
+        100%{
+            transform: scale(1);
+        }
+        
+    }
+    .h:hover{
+        animation-play-state: paused;
+    }
     
